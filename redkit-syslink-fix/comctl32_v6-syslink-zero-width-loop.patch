@@ -1,0 +1,23 @@
+--- a/dlls/comctl32_v6/syslink.c
++++ b/dlls/comctl32_v6/syslink.c
+@@ -1243,10 +1243,16 @@
+ 
+                     if(LineLen == 0)
+                     {
+-                        /* move one line down, the word didn't fit into the line */
+-                        x = SL_LEFTMARGIN;
+-                        y += LineHeight;
+-                        continue;
++                        if(x != SL_LEFTMARGIN)
++                        {
++                            /* move one line down, the word didn't fit into the line */
++                            x = SL_LEFTMARGIN;
++                            y += LineHeight;
++                            continue;
++                        }
++                        /* nothing fits even at the start of a line, e.g. a break
++                         * character in a control narrower than one character */
++                        LineLen = 1;
+                     }
+ 
+                     if(LineLen != n)

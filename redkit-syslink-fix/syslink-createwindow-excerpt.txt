@@ -1,0 +1,1 @@
+15681.072:0834:0838:trace:win:NtUserCreateWindowEx ex_style 0, class_name L"6.0.2600.2982!SysLink", version <null>, window_name L"<A HREF=\"https://cdprojektred.atlassian.net/\">Getting started</A>", style 0x42010000, x 0, y 0, cx 1, cy 1, parent 0x501f0, menu 0xffffffffffff873b, class_instance 0x140000000, params 0x0, flags 0, instance 0x140000000, class L"SysLink", ansi 0

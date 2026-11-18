@@ -1,0 +1,15 @@
+== menu 2026-11-15 22:48:05
+t.MaxFPS                                      (30.0, 30.0)
+t.Streamline.Reflex.Enable                    (0, 0)
+t.Streamline.Reflex.Mode                      (0, 0)
+t.Streamline.Reflex.Auto                      (1, 1)
+r.Streamline.DLSSG.Enable                     (0, 0)
+r.Streamline.DLSSG.FullScreenMenuDetection    (0, 0)
+    _M4FXTemporalScalingEffectV4 x1
+    _MFXTemporalScalingEffectV4 x1
+    _M4FXTemporalScalingEffectV4._filter x1
+    _MFXTemporalScalingEffectV4._filter x1
+    _MFXTemporalScalingEffectV4._timingRecord x1
+    _M4FXTemporalScalingEffectV4.device4 x1
+    MDETemporalScaler._temporalScaler x1
+    MDETemporalScaler x1
